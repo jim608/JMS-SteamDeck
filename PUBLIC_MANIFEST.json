@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "repository": "jim608/JMS-SteamDeck",
+  "snapshotDate": "2026-10-24",
+  "purpose": "documentation_and_future_Deck_releases",
+  "applicationSource": "https://github.com/jim608/JMS-Android/tree/jms",
+  "appSourceForkIncluded": false,
+  "onlyDocumentationAndLicense": true,
+  "publicDeckBinaryAvailable": false,
+  "publicDeckUpdateFeedAvailable": false,
+  "binaryPublicationReady": false,
+  "candidate": {
+    "kind": "unpublished_portable_test",
+    "versionName": "0.11.1-jms.45-deck-test.20261024",
+    "buildNumber": 47,
+    "sourceFingerprint": "56b85e487e577b801c6912576086bbd0806a03dc8900dfe5fa6275ec081fe64a",
+    "publicationSourceCommitBound": false,
+    "nativeLicenseClosureVerified": false,
+    "steamOsRuntimeVerified": false,
+    "physicalDeckControllerVerified": false
+  },
+  "license": {
+    "name": "GNU General Public License version 3",
+    "unchangedSharedSourceLicense": true,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "primaryReferences": [
+    "https://github.com/jim608/JMS-Android",
+    "https://github.com/jim608/JMS-Android/tree/jms",
+    "https://github.com/jim608/JMS-Linux",
+    "https://github.com/jim608/JMS-Linux/releases/tag/v0.11.1-jms.44",
+    "https://github.com/DonutWare/Fladder"
+  ],
+  "files": {
+    "CONTROLLER.md": {
+      "sha256": "ed13abeb8213a2509fd72e44fe46f41c1429130e3e3abfead80e0f709d974e56",
+      "bytes": 1346
+    },
+    "INSTALL.md": {
+      "sha256": "a088b40f0b544b92d77f5e22c985ca07de54cce43de338a565caec55bd074579",
+      "bytes": 1136
+    },
+    "LICENSE": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    "README.md": {
+      "sha256": "39a7f7b9b61a13430b54878a11d3dc06011a886f38c6bfc248d48a758b492b0f",
+      "bytes": 1154
+    },
+    "STATUS.md": {
+      "sha256": "6445a83cf979d55720b1d11198c5e3b03d64ba32d26dd94fa76750f3c988039b",
+      "bytes": 1219
+    },
+    "UPDATE.md": {
+      "sha256": "4f316446f0b23aa197ae08b163c8ad9a2f58dedfbe12d977430cb8b522046198",
+      "bytes": 848
+    }
+  }
+}
