@@ -1,11 +1,7 @@
-# 安裝與平台範圍
+# 安裝 Steam Deck 測試版
 
-目前沒有本庫公開的 Deck 安裝包，因此暫不提供安裝命令。已產生的本機測試候選仍受 [發布條件](STATUS.md) 限制。
+1. 從 [JMS Steam Deck 預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.69-deck-test) 下載 `JMS-SteamDeck-TEST-*.tar.gz`，比對發行說明所列的 SHA-256。
+2. 在 SteamOS 桌面模式解壓到新的可寫入資料夾，保留所有子目錄。在該目錄執行 `sha256sum -c SHA256SUMS.txt` 可逐檔核對。
+3. 依照 `README-STEAMDECK-TEST.md` 確認系統有 GTK 3、libsecret、mpv 等依賴。在 Steam 新增非 Steam 遊戲，選擇 `Launch-JMS-SteamDeck.sh`，再設定[按鍵映射](CONTROLLER.md)。
 
-SteamOS／Linux 與在 Steam Deck 上使用 Android 環境是不同目標。Linux x86-64 封裝不能當成 Android APK；Android 版本請參考 [JMS-Android](https://github.com/jim608/JMS-Android) 的對應說明，不推定任何特定 Android 環境已相容。
-
-未來有公開 Deck 候選時，請先確認版本明列 SteamOS／Linux x86-64、所需依賴及驗證範圍，再核對同版 SHA256。完整解壓到使用者可寫入的獨立資料夾，保留啟動器、資料與授權結構；勿混用不同平台或版本的檔案。這是後續交付要求，不表示目前已有可下載成品。
-
-保留 SteamOS 的唯讀保護與既有系統安全設定。此文件不要求停用唯讀模式、修改系統分區或以系統管理權限執行 App。
-
-[JMS-Linux `.44`](https://github.com/jim608/JMS-Linux/releases/tag/v0.11.1-jms.44) 是既有 Arch／EndeavourOS 渠道的參考；不要把它的 pacman 安裝流程直接套用到 SteamOS。
+請保留 SteamOS 的唯讀保護。這個 Linux x64 可攜包需要系統多媒體函式庫。需要連同多媒體依賴一起安裝時，請參考 [JMS Linux Flatpak](https://github.com/jim608/JMS-Linux)。

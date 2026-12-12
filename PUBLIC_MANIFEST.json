@@ -1,24 +1,13 @@
 {
   "schemaVersion": 1,
   "repository": "jim608/JMS-SteamDeck",
-  "snapshotDate": "2026-10-24",
-  "purpose": "documentation_and_future_Deck_releases",
+  "purpose": "documentation_and_portable_deck_prereleases",
   "applicationSource": "https://github.com/jim608/JMS-Android/tree/jms",
   "appSourceForkIncluded": false,
   "onlyDocumentationAndLicense": true,
-  "publicDeckBinaryAvailable": false,
+  "publicDeckBinaryAvailable": true,
   "publicDeckUpdateFeedAvailable": false,
-  "binaryPublicationReady": false,
-  "candidate": {
-    "kind": "unpublished_portable_test",
-    "versionName": "0.11.1-jms.45-deck-test.20261024",
-    "buildNumber": 47,
-    "sourceFingerprint": "56b85e487e577b801c6912576086bbd0806a03dc8900dfe5fa6275ec081fe64a",
-    "publicationSourceCommitBound": false,
-    "nativeLicenseClosureVerified": false,
-    "steamOsRuntimeVerified": false,
-    "physicalDeckControllerVerified": false
-  },
+  "binaryPublicationReady": true,
   "license": {
     "name": "GNU General Public License version 3",
     "unchangedSharedSourceLicense": true,
@@ -28,33 +17,60 @@
     "https://github.com/jim608/JMS-Android",
     "https://github.com/jim608/JMS-Android/tree/jms",
     "https://github.com/jim608/JMS-Linux",
-    "https://github.com/jim608/JMS-Linux/releases/tag/v0.11.1-jms.44",
     "https://github.com/DonutWare/Fladder"
   ],
   "files": {
     "CONTROLLER.md": {
-      "sha256": "ed13abeb8213a2509fd72e44fe46f41c1429130e3e3abfead80e0f709d974e56",
-      "bytes": 1346
+      "sha256": "af0e7baed4d77913d0c3e6aa0f1c71d413ae4cb597a0fa4654b92f90f94f62a9",
+      "bytes": 805
     },
     "INSTALL.md": {
-      "sha256": "a088b40f0b544b92d77f5e22c985ca07de54cce43de338a565caec55bd074579",
-      "bytes": 1136
+      "sha256": "70d9e7329d6b4cc31bc4d96c5e963430fa5c67dd418f9d633b181d56cce49dc7",
+      "bytes": 792
     },
     "LICENSE": {
       "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
       "bytes": 35149
     },
     "README.md": {
-      "sha256": "39a7f7b9b61a13430b54878a11d3dc06011a886f38c6bfc248d48a758b492b0f",
-      "bytes": 1154
+      "sha256": "c019821227a9e295a881cd648be7989f2b09703b6fe35120b720f93a17ba5300",
+      "bytes": 2389
+    },
+    "README.en.md": {
+      "sha256": "d78ea069b5852225722457a47438649e93d304466aa3741f6be7628668531df3",
+      "bytes": 2579
     },
     "STATUS.md": {
-      "sha256": "6445a83cf979d55720b1d11198c5e3b03d64ba32d26dd94fa76750f3c988039b",
-      "bytes": 1219
+      "sha256": "dcce08bde2a948a792f28f6450138a484840a2ecca019244a158a8b4aa095516",
+      "bytes": 884
     },
     "UPDATE.md": {
-      "sha256": "4f316446f0b23aa197ae08b163c8ad9a2f58dedfbe12d977430cb8b522046198",
-      "bytes": 848
+      "sha256": "1e49963cce96709c878c44b890a5812b3a90cb44cc2ab34ec1b5c50bbe2d6177",
+      "bytes": 592
+    }
+  },
+  "release": {
+    "kind": "portable_test_prerelease",
+    "tag": "v0.12.1-jms.69-deck-test",
+    "versionName": "0.12.1-jms.69",
+    "buildNumber": 80,
+    "sourceCommit": "f11b2b9b5006547c0dbf3bb45307f1e15c1856b2",
+    "sourceFingerprint": "fcd65bdb86ac241ebe8347f6d9d2dcee1a2e30712a0b159c034879a5c0e4b457",
+    "steamOsRuntimeVerified": false,
+    "physicalDeckControllerVerified": false,
+    "assets": {
+      "JMS-SteamDeck-TEST-0.12.1-jms.69+80-linux-x64-fcd65bdb86ac.tar.gz": {
+        "sha256": "edec278315e18f9872476d0bcbe544e732a954911487823055e64d95aba559c1",
+        "size": 51844194
+      },
+      "JMS-Application-Source-f11b2b9b5006.zip": {
+        "sha256": "d83913b8e8070ede44d1bbfdd1a33c1ba8557097302eed66316ec1c11788e57c",
+        "size": 89072996
+      },
+      "JMS-SteamDeck-0.12.1-jms.69-native-sources.tar.gz": {
+        "sha256": "864ca8a5e8e5aaa856ae153018761031abb8ff8e161fe9f7e7d3266e48b01fc8",
+        "size": 14213325
+      }
     }
   }
 }

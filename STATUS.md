@@ -1,16 +1,11 @@
-# 狀態與發布條件
+# Steam Deck TEST 0.12.1-jms.69+80
 
-狀態日期：2026-10-24。
-
-| 項目 | 目前狀態 |
+| 項目 | 驗證範圍 |
 | --- | --- |
-| App 來源 | 共用 [JMS-Android／jms](https://github.com/jim608/JMS-Android/tree/jms)，本庫不維護 App fork |
-| 公開 Deck 二進位／更新 feed | 尚無 |
-| 本機 v3 測試候選 | `.45`、build 47，來源指紋前綴 `56b85e487e57`；不是已發布 commit 或正式版識別 |
-| 本機驗證 | 來源前後 SHA、套件 CRC／成員 SHA、ELF loader 檢查與隔離空白啟動已有紀錄 |
-| 原生材料／授權閉包 | `nativeLicenseClosureVerified=false`，發布阻擋尚未解除 |
-| SteamOS／Deck／控制器實機 | 未驗證 |
+| 下載 | [Linux x64 可攜式預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.69-deck-test)，手動更新 |
+| App 來源 | [共用程式 f11b2b9b5006](https://github.com/jim608/JMS-Android/tree/f11b2b9b5006547c0dbf3bb45307f1e15c1856b2) |
+| 啟動測試 | 在無網路、無預設 ALSA 混音器的隔離 Linux 環境解壓實際執行包，以掌機模式開啟到伺服器選擇頁 |
+| 套件 | 核對可執行檔與函式庫的相依性、封存檔內的 SHA-256 和啟動器的執行權限 |
+| 裝置待測 | Steam Deck、SteamOS、實體手把、Steam Input、登入後播放與字幕、音效、GPU、HDR、休眠恢復 |
 
-公開二進位前，至少須完成：可核對的 App source commit 與完整對應來源、原生材料及授權閉包、實際目標平台依賴與啟動驗證、版本及校驗檔一致性，以及清楚的安裝／更新／回退說明。裝置播放、手把、字幕、休眠恢復等未驗項目須逐項列出，不能用隔離 Linux 啟動代替實體 Deck 驗收。
-
-此文件集僅準備發行說明；不表示已上傳候選、建立 Release、提供 feed，或完成任何安裝。後續狀態以本庫正式發布說明及其對應校驗檔為準。
+同一發行頁附上完整的 App 來源 ZIP 及原生依賴來源。GitHub 依標籤自動產生的原始碼封存僅含本文件庫的內容。
