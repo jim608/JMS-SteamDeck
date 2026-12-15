@@ -4,15 +4,15 @@
 
 JMS is a Jellyfin client for browsing and playing media from your own server. This repository offers a portable Linux x64 test build for handheld use. Its interface accepts keyboard input mapped through Steam Input.
 
-## What's new in .70
+## Interface updates in .71
 
-- Choose **Rewatch** on a series or season page. Next Up includes episodes you have watched before. The rewatch position stays in this installation and your original watched status is preserved.
-- Open **How to use JMS** from More or Settings. Select the issue tracker or source in About to scan a QR code with your phone.
-- Signing in to JMS also tries to connect to verified Seerr services. If a session cannot be restored, you may need to verify the account again.
+- Type on the on-screen keyboard and press **Up** to reach the search suggestions. The list scrolls as you move through it. Press **A** to use the highlighted suggestion or **B** to close the keyboard.
+- Clearing a search discards results that arrive late. Backspace removes an entire emoji in one press.
+- The play button stays clear of the timeline. Scroll to reach controls in short windows. When you enlarge text, cards without artwork give priority to the title.
 
 ## Download and launch
 
-1. Open the [Steam Deck TEST 0.12.1-jms.70+81 prerelease](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.70-deck-test). Under **Assets**, download the runtime archive whose name starts with `JMS-SteamDeck-TEST-` and ends in `.tar.gz`. The release notes list its size and SHA-256 checksum.
+1. Open the [Steam Deck TEST 0.12.1-jms.71+82 prerelease](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.71-deck-test). Under **Assets**, download the runtime archive whose name starts with `JMS-SteamDeck-TEST-` and ends in `.tar.gz`. The release notes list its size and SHA-256 checksum.
 2. In SteamOS Desktop Mode, extract the entire archive into a new folder you can write to. Keep `jms`, `lib/` and `data/` together. The build uses system multimedia libraries. See the bundled `README-STEAMDECK-TEST.md` for dependencies.
 3. In Steam, choose **Add a Non-Steam Game** and select the extracted `Launch-JMS-SteamDeck.sh`. The launcher enables `--handheld` automatically. When you open JMS for the first time, enter your Jellyfin server address and sign in.
 
@@ -26,6 +26,6 @@ Deck test builds use manual updates. Check the [release list](https://github.com
 
 ## Source and documentation
 
-The 0.12.1-jms.70+81 release includes `JMS-Application-Source-adb9f32fee43.zip` and `JMS-SteamDeck-0.12.1-jms.70-native-sources.tar.gz` under **Assets**. JMS maintains the handheld interface and its own release channel. The shared app is based on [Fladder](https://github.com/DonutWare/Fladder) and distributed under [GPLv3](LICENSE). [App source for this build](https://github.com/jim608/JMS-Android/tree/adb9f32fee43b56a441a61fab05ad9c044f96ef4)
+The 0.12.1-jms.71+82 release includes `JMS-Application-Source-f9bfcdb5aeb2.zip` and `JMS-SteamDeck-0.12.1-jms.71-native-sources.tar.gz` under **Assets**. JMS maintains the handheld interface and its own release channel. The shared app is based on [Fladder](https://github.com/DonutWare/Fladder) and distributed under [GPLv3](LICENSE). [App source for this build](https://github.com/jim608/JMS-Android/tree/f9bfcdb5aeb2747babc27f6383b57e3b54722443)
 
 [Installation](INSTALL.md) · [Updates and rollback](UPDATE.md) · [Test coverage](STATUS.md) (Traditional Chinese)
