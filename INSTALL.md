@@ -1,6 +1,6 @@
 # 安裝 Steam Deck 測試版
 
-1. 從 [JMS Steam Deck 預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.69-deck-test) 下載 `JMS-SteamDeck-TEST-*.tar.gz`，比對發行說明所列的 SHA-256。
+1. 從 [JMS Steam Deck 預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.70-deck-test) 下載 `JMS-SteamDeck-TEST-*.tar.gz`，比對發行說明所列的 SHA-256。
 2. 在 SteamOS 桌面模式解壓到新的可寫入資料夾，保留所有子目錄。在該目錄執行 `sha256sum -c SHA256SUMS.txt` 可逐檔核對。
 3. 依照 `README-STEAMDECK-TEST.md` 確認系統有 GTK 3、libsecret、mpv 等依賴。在 Steam 新增非 Steam 遊戲，選擇 `Launch-JMS-SteamDeck.sh`，再設定[按鍵映射](CONTROLLER.md)。
 
