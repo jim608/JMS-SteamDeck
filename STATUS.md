@@ -1,11 +1,11 @@
-# Steam Deck TEST 0.12.1-jms.72+83
+# Steam Deck TEST 0.12.1-jms.74+85
 
 | 項目 | 驗證範圍 |
 | --- | --- |
-| 下載 | [Linux x64 可攜式預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.72-deck-test)，手動更新 |
-| App 來源 | [共用程式 6ff29bb9ec06](https://github.com/jim608/JMS-Android/tree/6ff29bb9ec06a57daeea8ca95ca678e704b6792a) |
+| 下載 | [Linux x64 可攜式預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.74-deck-test)，手動更新 |
+| App 來源 | [共用程式 e475f619598d](https://github.com/jim608/JMS-Android/tree/e475f619598d5e79e21e0350c71c8bdc0a769ac8) |
 | 啟動測試 | 在無網路、無預設 ALSA 混音器的隔離 Linux 環境解壓實際執行包，以掌機模式開啟到伺服器選擇頁 |
-| 操作測試 | 以 Flutter 模擬方向鍵、媒體庫捲動及大字排版，另在隔離 Linux 環境傳送鍵盤按鍵 |
+| 操作測試 | 在隔離 Linux 環境傳送方向鍵，核對初始畫面與按鍵操作後的擷取畫面 |
 | 套件 | 核對可執行檔與函式庫的相依性、封存檔內的 SHA-256 和啟動器的執行權限 |
 | 裝置待測 | Steam Deck、SteamOS、實體手把、Steam Input、登入後播放與字幕、音效、GPU、HDR、休眠恢復 |
 
