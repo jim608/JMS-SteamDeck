@@ -4,15 +4,15 @@
 
 JMS 是 Jellyfin 用戶端，可連到自己的伺服器、瀏覽媒體庫及播放影片。這裡提供 Linux x64 掌機可攜式測試包，使用 Steam Input 的鍵盤映射操作介面。
 
-## .71 介面與操作調整
+## .72 介面與操作調整
 
-- 在螢幕鍵盤上輸入關鍵字，按方向鍵向上進入搜尋建議，移到清單末端時會自動捲動。按 **A** 套用選取的建議，按 **B** 關閉鍵盤。
-- 清除搜尋文字後，先前的查詢結果不會再次出現。退格也能一次刪除完整的表情符號。
-- 播放鍵與進度條分開顯示。可用高度不足時，可捲動查看其他控制項。放大字體後，缺少封面的卡片會優先顯示片名。
+- 用方向鍵向下瀏覽媒體庫時，選取的封面、片名和年份會一起捲入畫面。即使偏好大封面，也能看清楚目前選到哪一部。
+- 首頁導覽列固定在上方，JMS 標誌不再遮住「繼續播放」。
+- 放大字體後，媒體庫清單會為文字保留空間。瀑布流中沒有封面的影片只顯示一次片名。
 
 ## 下載與啟動
 
-1. 開啟 [Steam Deck TEST 0.12.1-jms.71+82 預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.71-deck-test)。在 **Assets** 選擇以 `JMS-SteamDeck-TEST-` 開頭、`.tar.gz` 結尾的執行包。發行說明列有檔案大小與 SHA-256，可用來核對下載。
+1. 開啟 [Steam Deck TEST 0.12.1-jms.72+83 預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.72-deck-test)。在 **Assets** 選擇以 `JMS-SteamDeck-TEST-` 開頭、`.tar.gz` 結尾的執行包。發行說明列有檔案大小與 SHA-256，可用來核對下載。
 2. 在 SteamOS 桌面模式中，把整個封存檔解壓到自己可寫入的新資料夾，保留 `jms`、`lib/` 與 `data/` 的相對位置。套件使用系統的多媒體函式庫，依賴說明在包內的 `README-STEAMDECK-TEST.md`。
 3. 在 Steam 選擇「新增非 Steam 遊戲」，指定解壓後的 `Launch-JMS-SteamDeck.sh`。這個啟動器會自動啟用 `--handheld`。第一次開啟 JMS 時輸入自己的 Jellyfin 伺服器網址並登入。
 
@@ -26,6 +26,6 @@ Deck 測試包目前採手動更新。日後請到[發行列表](https://github.
 
 ## 原始碼與文件
 
-0.12.1-jms.71+82 的 **Assets** 同時提供 `JMS-Application-Source-f9bfcdb5aeb2.zip` 和 `JMS-SteamDeck-0.12.1-jms.71-native-sources.tar.gz`。JMS 獨立維護掌機介面與發行頻道。共用 App 基於 [Fladder](https://github.com/DonutWare/Fladder)，以 [GPLv3](LICENSE) 發布。[此版 App 原始碼](https://github.com/jim608/JMS-Android/tree/f9bfcdb5aeb2747babc27f6383b57e3b54722443)
+0.12.1-jms.72+83 的 **Assets** 同時提供 `JMS-Application-Source-6ff29bb9ec06.zip` 和 `JMS-SteamDeck-0.12.1-jms.72-native-sources.tar.gz`。JMS 獨立維護掌機介面與發行頻道。共用 App 基於 [Fladder](https://github.com/DonutWare/Fladder)，以 [GPLv3](LICENSE) 發布。[此版 App 原始碼](https://github.com/jim608/JMS-Android/tree/6ff29bb9ec06a57daeea8ca95ca678e704b6792a)
 
 [安裝](INSTALL.md) · [更新與回復舊版](UPDATE.md) · [測試範圍](STATUS.md)
