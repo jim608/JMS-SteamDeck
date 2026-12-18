@@ -15,4 +15,4 @@
 
 ## 其他安裝方式
 
-Android 手機、Android TV、Windows 與支援內建更新的 Arch 安裝版也有選用的自動下載。Android 額外要求系統判定為非計量網路。Flatpak 的選用預先下載使用[主機計時器](https://github.com/jim608/JMS-Android/blob/d51eef29fa4640217ebaf721c8c1b37d6cc70027/flatpak/prefetch/README.md)，只處理指定的已安裝頻道。Web 和 iOS 網頁版使用伺服器提供的版本。
+Android 手機、Android TV、Windows 與支援內建更新的 Arch 安裝版也有選用的自動下載。Android 額外要求系統判定為非計量網路。Flatpak 的選用預先下載使用[主機計時器](https://github.com/jim608/JMS-Android/blob/f692b244de9307c272501ae834303418808a854f/flatpak/prefetch/README.md)，只處理指定的已安裝頻道。Web 和 iOS 網頁版使用伺服器提供的版本。

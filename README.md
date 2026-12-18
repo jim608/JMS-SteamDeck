@@ -4,20 +4,20 @@
 
 JMS 是 Jellyfin 用戶端，可連到自己的伺服器、瀏覽媒體庫及播放影片。這裡提供 Linux x64 掌機可攜式測試包，使用 Steam Input 的鍵盤映射操作介面。
 
-## .81 播放與跨裝置接力
+## .82 環境光、書籤與跨裝置同步
 
-- 改善長按方向鍵、控制器提示與進度條預覽。播放診斷可協助分辨網路延遲、轉碼及裝置掉幀。
-- 可依影集記住音軌、字幕及偏移。伺服器能提供文字字幕時，可用聽到的台詞校正時間。
-- 可把進度交給另一台裝置接續播放。一起看加入準備狀態和表情反應，實際操作取決於伺服器權限及雙方版本。
+- 在環境光設定中關閉上下光暈時，左右光暈仍會保留。每台裝置可分別設定。
+- 在電影或單集詳情預覽播放方式。支援的播放器可儲存本機場景書籤，並以台詞校正 ASS 和 SSA 字幕。
+- 可選擇透過 Jellyfin 同步追番、重看進度和影集選軌偏好。同步預設關閉。一起看時可選擇分享本片的延遲、時間差和緩衝狀態。
 - 追番中心列出一週播出日期與新集數。觀看統計由這台裝置累計，可停用或清除。
 
-- 如果已使用 .79 隨附的啟動器和 Python 3.10 以上版本，可在「設定 → 關於」確認更新。自動下載預設關閉。
+- 如果已使用 .79 或更新版本隨附的啟動器和 Python 3.10 以上版本，可在「設定 → 關於」確認更新。自動下載預設關閉。
 - 更早版本請解壓到新資料夾。完全關閉 JMS 後，可在首次啟動前從舊版的 `.jms-steamdeck-test` 複製 `config` 和 `data` 到相同位置。
 - 可攜包需要系統提供 `libmpv.so.2` 等函式庫。請保留能運作的版本，實體 Steam Deck 的閃爍和播放穩定性仍待驗證。
 
 ## 下載與啟動
 
-1. 開啟 [Steam Deck TEST 0.12.1-jms.81+92 預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.81-deck-test)。在 **Assets** 選擇以 `JMS-SteamDeck-TEST-` 開頭、`.tar.gz` 結尾的執行包。發行說明列有檔案大小與 SHA-256，可用來核對下載。
+1. 開啟 [Steam Deck TEST 0.12.1-jms.82+93 預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.82-deck-test)。在 **Assets** 選擇以 `JMS-SteamDeck-TEST-` 開頭、`.tar.gz` 結尾的執行包。發行說明列有檔案大小與 SHA-256，可用來核對下載。
 2. 在 SteamOS 桌面模式中，把整個封存檔解壓到自己可寫入的新資料夾，保留 `jms`、`lib/` 與 `data/` 的相對位置。套件使用系統的多媒體函式庫，依賴說明在包內的 `README-STEAMDECK-TEST.md`。
 3. 在 Steam 選擇「新增非 Steam 遊戲」，指定解壓後的 `Launch-JMS-SteamDeck.sh`。這個啟動器會自動啟用 `--handheld`。第一次開啟 JMS 時輸入自己的 Jellyfin 伺服器網址並登入。
 
@@ -31,6 +31,6 @@ JMS 是 Jellyfin 用戶端，可連到自己的伺服器、瀏覽媒體庫及播
 
 ## 原始碼與文件
 
-0.12.1-jms.81+92 的 **Assets** 同時提供 `JMS-Application-Source-d51eef29fa46.zip` 和 `JMS-SteamDeck-0.12.1-jms.81-native-sources.tar.gz`。JMS 獨立維護掌機介面與發行頻道。共用 App 基於 [Fladder](https://github.com/DonutWare/Fladder)，以 [GPLv3](LICENSE) 發布。[此版 App 原始碼](https://github.com/jim608/JMS-Android/tree/d51eef29fa4640217ebaf721c8c1b37d6cc70027)
+0.12.1-jms.82+93 的 **Assets** 同時提供 `JMS-Application-Source-f692b244de93.zip` 和 `JMS-SteamDeck-0.12.1-jms.82-native-sources.tar.gz`。JMS 獨立維護掌機介面與發行頻道。共用 App 基於 [Fladder](https://github.com/DonutWare/Fladder)，以 [GPLv3](LICENSE) 發布。[此版 App 原始碼](https://github.com/jim608/JMS-Android/tree/f692b244de9307c272501ae834303418808a854f)
 
 [安裝](INSTALL.md) · [更新與回復舊版](UPDATE.md) · [測試範圍](STATUS.md)
