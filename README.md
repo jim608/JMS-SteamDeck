@@ -4,12 +4,11 @@
 
 JMS 是 Jellyfin 用戶端，可連到自己的伺服器、瀏覽媒體庫及播放影片。這裡提供 Linux x64 掌機可攜式測試包，使用 Steam Input 的鍵盤映射操作介面。
 
-## .82 環境光、書籤與跨裝置同步
+## .84 環境光自動同步與片頭提示
 
-- 在環境光設定中關閉上下光暈時，左右光暈仍會保留。每台裝置可分別設定。
-- 在電影或單集詳情預覽播放方式。支援的播放器可儲存本機場景書籤，並以台詞校正 ASS 和 SSA 字幕。
-- 可選擇透過 Jellyfin 同步追番、重看進度和影集選軌偏好。同步預設關閉。一起看時可選擇分享本片的延遲、時間差和緩衝狀態。
-- 追番中心列出一週播出日期與新集數。觀看統計由這台裝置累計，可停用或清除。
+- 開啟環境光後，光暈會自動跟隨影片。保留強度、範圍與上下光暈設定，移除秒數選項。取樣失敗時會保留原來的顏色。
+- 片頭章節有明確結束時間時，可以選擇「跳過片頭」或「繼續觀看」。收起播放控制列後仍可操作提示。
+- 減少啟動等待，並修正片庫載入後仍顯示離線的問題。
 
 - 如果已使用 .79 或更新版本隨附的啟動器和 Python 3.10 以上版本，可在「設定 → 關於」確認更新。自動下載預設關閉。
 - 更早版本請解壓到新資料夾。完全關閉 JMS 後，可在首次啟動前從舊版的 `.jms-steamdeck-test` 複製 `config` 和 `data` 到相同位置。
@@ -17,7 +16,7 @@ JMS 是 Jellyfin 用戶端，可連到自己的伺服器、瀏覽媒體庫及播
 
 ## 下載與啟動
 
-1. 開啟 [Steam Deck TEST 0.12.1-jms.82+93 預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.82-deck-test)。在 **Assets** 選擇以 `JMS-SteamDeck-TEST-` 開頭、`.tar.gz` 結尾的執行包。發行說明列有檔案大小與 SHA-256，可用來核對下載。
+1. 開啟 [Steam Deck TEST 0.12.1-jms.84+95 預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.84-deck-test)。在 **Assets** 選擇以 `JMS-SteamDeck-TEST-` 開頭、`.tar.gz` 結尾的執行包。發行說明列有檔案大小與 SHA-256，可用來核對下載。
 2. 在 SteamOS 桌面模式中，把整個封存檔解壓到自己可寫入的新資料夾，保留 `jms`、`lib/` 與 `data/` 的相對位置。套件使用系統的多媒體函式庫，依賴說明在包內的 `README-STEAMDECK-TEST.md`。
 3. 在 Steam 選擇「新增非 Steam 遊戲」，指定解壓後的 `Launch-JMS-SteamDeck.sh`。這個啟動器會自動啟用 `--handheld`。第一次開啟 JMS 時輸入自己的 Jellyfin 伺服器網址並登入。
 
@@ -31,6 +30,6 @@ JMS 是 Jellyfin 用戶端，可連到自己的伺服器、瀏覽媒體庫及播
 
 ## 原始碼與文件
 
-0.12.1-jms.82+93 的 **Assets** 同時提供 `JMS-Application-Source-f692b244de93.zip` 和 `JMS-SteamDeck-0.12.1-jms.82-native-sources.tar.gz`。JMS 獨立維護掌機介面與發行頻道。共用 App 基於 [Fladder](https://github.com/DonutWare/Fladder)，以 [GPLv3](LICENSE) 發布。[此版 App 原始碼](https://github.com/jim608/JMS-Android/tree/f692b244de9307c272501ae834303418808a854f)
+0.12.1-jms.84+95 的 **Assets** 同時提供 `JMS-Application-Source-6401f4a924eb.zip` 和 `JMS-SteamDeck-0.12.1-jms.84-native-sources.tar.gz`。JMS 獨立維護掌機介面與發行頻道。共用 App 基於 [Fladder](https://github.com/DonutWare/Fladder)，以 [GPLv3](LICENSE) 發布。[此版 App 原始碼](https://github.com/jim608/JMS-Android/tree/6401f4a924ebcff326671225e8e80b5146ef8f27)
 
 [安裝](INSTALL.md) · [更新與回復舊版](UPDATE.md) · [測試範圍](STATUS.md)

@@ -4,12 +4,11 @@
 
 JMS is a Jellyfin client for browsing and playing media from your own server. This repository offers a portable Linux x64 test build for handheld use. Its interface accepts keyboard input mapped through Steam Input.
 
-## .82 Ambient lighting, bookmarks and device sync
+## .84 Automatic ambient light and intro prompts
 
-- Turn off the top and bottom glow while keeping the side glow. Each device remembers its own setting.
-- Preview how a movie or episode might play on its details page. Supported players can save scene bookmarks locally and adjust ASS or SSA timing using a line of dialogue.
-- Opt in to syncing followed shows, rewatch progress and series track preferences through Jellyfin. Sync is off by default. During SyncPlay, you can share latency, drift and buffering for the current video.
-- Follow shows to see this week’s schedule and new episodes. Watch statistics are local to this device and can be turned off or cleared.
+- Ambient light follows playback automatically. Adjust the intensity, spread and top and bottom glow without choosing an interval. A failed sample keeps the previous color.
+- Choose Skip Intro or Keep watching when an opening chapter has a clear end. The prompt stays available when the controls hide.
+- Startup waits are shorter and the library no longer appears offline after a successful load and a delayed connection check.
 
 - If you use the launcher from .79 or later with Python 3.10+, confirm the update in Settings → About. Automatic downloads are off by default.
 - For earlier builds, extract into a fresh directory. With JMS closed, you can copy `config` and `data` from your previous `.jms-steamdeck-test` folder into the same location before the first launch.
@@ -17,7 +16,7 @@ JMS is a Jellyfin client for browsing and playing media from your own server. Th
 
 ## Download and launch
 
-1. Open the [Steam Deck TEST 0.12.1-jms.82+93 prerelease](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.82-deck-test). Under **Assets**, download the runtime archive whose name starts with `JMS-SteamDeck-TEST-` and ends in `.tar.gz`. The release notes list its size and SHA-256 checksum.
+1. Open the [Steam Deck TEST 0.12.1-jms.84+95 prerelease](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.84-deck-test). Under **Assets**, download the runtime archive whose name starts with `JMS-SteamDeck-TEST-` and ends in `.tar.gz`. The release notes list its size and SHA-256 checksum.
 2. In SteamOS Desktop Mode, extract the entire archive into a new folder you can write to. Keep `jms`, `lib/` and `data/` together. The build uses system multimedia libraries. See the bundled `README-STEAMDECK-TEST.md` for dependencies.
 3. In Steam, choose **Add a Non-Steam Game** and select the extracted `Launch-JMS-SteamDeck.sh`. The launcher enables `--handheld` automatically. When you open JMS for the first time, enter your Jellyfin server address and sign in.
 
@@ -31,6 +30,6 @@ Keep the same launcher shortcut for future updates. If the new build cannot star
 
 ## Source and documentation
 
-The 0.12.1-jms.82+93 release includes `JMS-Application-Source-f692b244de93.zip` and `JMS-SteamDeck-0.12.1-jms.82-native-sources.tar.gz` under **Assets**. JMS maintains the handheld interface and its own release channel. The shared app is based on [Fladder](https://github.com/DonutWare/Fladder) and distributed under [GPLv3](LICENSE). [App source for this build](https://github.com/jim608/JMS-Android/tree/f692b244de9307c272501ae834303418808a854f)
+The 0.12.1-jms.84+95 release includes `JMS-Application-Source-6401f4a924eb.zip` and `JMS-SteamDeck-0.12.1-jms.84-native-sources.tar.gz` under **Assets**. JMS maintains the handheld interface and its own release channel. The shared app is based on [Fladder](https://github.com/DonutWare/Fladder) and distributed under [GPLv3](LICENSE). [App source for this build](https://github.com/jim608/JMS-Android/tree/6401f4a924ebcff326671225e8e80b5146ef8f27)
 
 [Installation](INSTALL.md) · [Updates and rollback](UPDATE.md) · [Test coverage](STATUS.md) (Traditional Chinese)
