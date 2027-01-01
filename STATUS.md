@@ -1,9 +1,9 @@
-# Steam Deck TEST 0.12.1-jms.87+98
+# Steam Deck TEST 0.12.1-jms.88+99
 
 | 項目 | 驗證範圍 |
 | --- | --- |
-| 下載 | [Linux x64 可攜式預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.87-deck-test)，.79 之前需手動升級 |
-| App 來源 | [共用程式 1cc04ea86125](https://github.com/jim608/JMS-Android/tree/1cc04ea861253e0a629a378801a3ed9dbd8bce24) |
+| 下載 | [Linux x64 可攜式預發行版](https://github.com/jim608/JMS-SteamDeck/releases/tag/v0.12.1-jms.88-deck-test)，.79 之前需手動升級 |
+| App 來源 | [共用程式 d65f4b42728c](https://github.com/jim608/JMS-Android/tree/d65f4b42728c3e36b0fbc694ff0bf6850df5d3b1) |
 | 啟動測試 | 在無網路、無預設 ALSA 混音器的隔離 Linux 環境解壓實際執行包，以掌機模式開啟到伺服器選擇頁 |
 | 操作測試 | 在隔離 Linux 環境傳送方向鍵，核對初始畫面與按鍵操作後的擷取畫面 |
 | 套件 | 核對可執行檔與函式庫的相依性、封存檔內的 SHA-256 和啟動器的執行權限 |

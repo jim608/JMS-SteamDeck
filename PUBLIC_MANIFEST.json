@@ -25,7 +25,7 @@
       "bytes": 1126
     },
     "INSTALL.md": {
-      "sha256": "83fa32a349318b061f54117cb5568965406f9817bd3a21496c49b4b174e5656f",
+      "sha256": "0fd19b198b5eb2994f42f2b9413dd930776de1c8b6c6bad1383dd2907a0d5cf2",
       "bytes": 1267
     },
     "LICENSE": {
@@ -33,42 +33,42 @@
       "bytes": 35149
     },
     "README.md": {
-      "sha256": "82f636540390f5579adcef92292b3af06d4eeef1783a8b412a2302705915f84a",
-      "bytes": 3637
+      "sha256": "e43650a8c45d661fb1668e07f1f73de3feee47dc66b3a1b6bda645fd7324ca44",
+      "bytes": 3661
     },
     "README.en.md": {
-      "sha256": "64caf61d67038f99a18dfa28a5550db9ee2607b4c220fcc384fd8c5f830cf489",
-      "bytes": 3987
+      "sha256": "882e64971854459f3d47d0bd1436a07111a1ca8cd122add0924a957a3d0905ba",
+      "bytes": 3962
     },
     "STATUS.md": {
-      "sha256": "657a0487a3c16adafecb30dc41aafad4df616c319e394dd7409877da64211962",
+      "sha256": "56fdef1b33c7c3ee1646f1f34c638e288cc7e3c05f572045037467e3edbc0aaf",
       "bytes": 1008
     },
     "UPDATE.md": {
-      "sha256": "ce4747bd459035449be3744313c837eca0f6e64f064f91721c2bf25c60fd9d2f",
+      "sha256": "3895efa1a0d90c5df0b377533b3203949f220719ab57c3882dca621714350253",
       "bytes": 1892
     }
   },
   "release": {
     "kind": "portable_test_prerelease",
-    "tag": "v0.12.1-jms.87-deck-test",
-    "versionName": "0.12.1-jms.87",
-    "buildNumber": 98,
-    "sourceCommit": "1cc04ea861253e0a629a378801a3ed9dbd8bce24",
-    "sourceFingerprint": "89390d02085b9e5c652083f45058b5a99b0e12264ce66d05d662a0de5623ec3a",
+    "tag": "v0.12.1-jms.88-deck-test",
+    "versionName": "0.12.1-jms.88",
+    "buildNumber": 99,
+    "sourceCommit": "d65f4b42728c3e36b0fbc694ff0bf6850df5d3b1",
+    "sourceFingerprint": "5d3f7660c8920fc180a396e8d16248a76d017ef236f6cbd0a9717c98bdd630c6",
     "steamOsRuntimeVerified": false,
     "physicalDeckControllerVerified": false,
     "assets": {
-      "JMS-SteamDeck-TEST-0.12.1-jms.87+98-linux-x64-89390d02085b.tar.gz": {
-        "sha256": "4829d10d316240cad62b633488ae77dc21ee40738188701d3b0d2a060e9666eb",
-        "size": 52574851
+      "JMS-SteamDeck-TEST-0.12.1-jms.88+99-linux-x64-5d3f7660c892.tar.gz": {
+        "sha256": "bdf15d62598cc9036414560f0b49e5d73311dc0344fc777a14243833f57ff078",
+        "size": 52616551
       },
-      "JMS-Application-Source-1cc04ea86125.zip": {
-        "sha256": "c63fa12d02aa3f5031e08f0524a20ec4e6ef25ef526bdb4af7bb20764bd433bb",
-        "size": 92020689
+      "JMS-Application-Source-d65f4b42728c.zip": {
+        "sha256": "9b9844c43593fa26db678ccf91e037a092358ec4afe364e8040e5fa9a603f8cc",
+        "size": 92139114
       },
-      "JMS-SteamDeck-0.12.1-jms.87-native-sources.tar.gz": {
-        "sha256": "e42fec8643ffb7857ffa9dfc25195e2cba67c8f8f3a3634ad7b4ce33401cc202",
+      "JMS-SteamDeck-0.12.1-jms.88-native-sources.tar.gz": {
+        "sha256": "12a617859747d62630eec1716a5a7fa5a836d293f79d3d1703bb633707d90107",
         "size": 6893897
       }
     }
